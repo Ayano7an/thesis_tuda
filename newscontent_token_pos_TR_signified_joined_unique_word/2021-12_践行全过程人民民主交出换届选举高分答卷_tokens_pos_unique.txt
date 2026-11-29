@@ -1,0 +1,9 @@
+方向盘_NOUN
+全覆盖_NOUN
+加持_NOUN
+减法_NOUN
+加法_NOUN
+贴心人_NOUN
+笨_ADJ
+硬核_ADJ
+防火墙_NOUN

@@ -1,0 +1,5 @@
+两_NUM 个_NUM 结合_NOUN
+八_NUM 个_NUM 能否_NOUN
+四_NUM 个_NUM 机关_NOUN
+两_NUM 个_NUM 联系_NOUN
+家_NOUN 、_PUNCT 站_NOUN 、_PUNCT 点_NOUN

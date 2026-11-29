@@ -1,0 +1,3 @@
+大_ADJ 喇叭_NOUN
+九_NUM 个_NUM 一律_NOUN
+十_NUM 严禁_NOUN

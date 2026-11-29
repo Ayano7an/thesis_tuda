@@ -1,0 +1,5 @@
+立法_NOUN 直通车_NOUN
+1_NUM +_NUM 8_NUM
+法治_NOUN 茶咖_NOUN
+立法_NOUN 翻译团_NOUN
+兰兰_PROPN 有画_VERB 说_VERB

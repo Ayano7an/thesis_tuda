@@ -1,0 +1,1 @@
+有_VERB 一_NUM 条_NUM （_PUNCT 法律_NOUN ）_PUNCT 采纳_VERB 了_PART 对_ADP 修正案_NOUN 做_VERB 文字_NOUN 修改_NOUN 的_PART 内容_NOUN

@@ -1,0 +1,2 @@
+两_NUM 个_NUM 结合_NOUN
+三_NUM 个_NUM 有效_ADJ 保证_NOUN

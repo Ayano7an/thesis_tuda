@@ -1,0 +1,8 @@
+列入_VERB 常务_ADJ 委员会_NOUN 会议_NOUN 议程_NOUN 的_PART 重要_VERB 的_PART 法律案_NOUN ，_PUNCT 经_ADP 委员长_NOUN 会议_NOUN 决定_VERB ，_PUNCT 可以_VERB 将_X 法律_NOUN 草案_NOUN 公布_VERB ，_PUNCT 征求_VERB 意见_NOUN 。_PUNCT
+小_ADJ 循环_NOUN
+全国_ADJ 人大_NOUN
+一次性_ADJ 消费_NOUN
+全_DET 链条_NOUN
+考虑_VERB 到_VERB 限制_VERB 机动车_NOUN 通行_VERB 的_PART 社会_NOUN 成本_NOUN 高_VERB ，_PUNCT 群众_NOUN 反响_NOUN 大_VERB ，_PUNCT 可以_VERB 不_ADV 在_ADP 本法_NOUN 中_PART 普遍_ADV 授权_VERB 实施_VERB ，_PUNCT 由_ADP 地方_NOUN 根据_ADP 具体_ADJ 情况_NOUN 在_ADP 地方性_ADJ 法规_NOUN 中_PART 规定_VERB 。_PUNCT 建议_VERB 删去_VERB 这_DET 一_NUM 规定_NOUN 。_PUNCT
+全国_ADJ 人大_NOUN WPPD_SIGN 参与_NOUN
+全国_NOUN 人大_NOUN

@@ -1,0 +1,6 @@
+超大_ADJ 规模_NOUN 民主_NOUN 难题_NOUN
+直达_VERB 高层_NOUN
+最后_ADJ 一刻_NOUN
+两_NUM 高_NOUN
+婚姻_NOUN 家庭_NOUN 编_NOUN
+夫妻_NOUN 一方_NOUN 在_ADP 婚姻_NOUN 关系_NOUN 存续_ADJ 期间_NOUN 以_ADP 个人_NOUN 名义_NOUN 超出_VERB 家庭_NOUN 日常_ADJ 生活_NOUN 需要_NOUN 所_PART 负_VERB 的_PART 债务_NOUN ，_PUNCT 不_ADV 属于_VERB 夫妻_NOUN 共同_ADJ 债务_NOUN

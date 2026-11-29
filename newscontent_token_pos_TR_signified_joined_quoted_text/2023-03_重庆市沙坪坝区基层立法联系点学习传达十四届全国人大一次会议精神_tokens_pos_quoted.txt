@@ -1,0 +1,4 @@
+两_NUM 个_NUM 确立_VERB
+四_NUM 个_NUM 机关_NOUN
+建设_VERB 好_VERB 基层_NOUN 立法_NOUN 联系点_NOUN
+后来居上_VERB ，_PUNCT 勇争_VERB 一流_NOUN

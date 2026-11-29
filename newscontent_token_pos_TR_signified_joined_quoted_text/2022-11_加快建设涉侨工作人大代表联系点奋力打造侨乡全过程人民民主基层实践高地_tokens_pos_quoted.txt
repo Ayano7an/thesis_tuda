@@ -1,0 +1,10 @@
+法定_ADJ 阵地_NOUN
+联络站_NOUN +_PUNCT
+双责_ADJ 任制_NOUN
+树立_VERB 典型_NOUN ，_PUNCT 以点带面_VERB ，_PUNCT 灵活_VERB 机动_NOUN ，_PUNCT 协同_ADV 发展_VERB
+巩固_VERB 和_CCONJ 发展_VERB 最_ADV 广泛_VERB 的_PART 爱国_ADJ 统一_ADJ 战线_NOUN
+歌飞_VERB 壮族_NOUN 三月_NOUN 三·情满玉_NOUN 林心连心_VERB
+大_ADJ 侨务_NOUN
+以侨_ADV 搭侨_VERB
+引进_VERB 来_VERB
+走_VERB 出去_VERB

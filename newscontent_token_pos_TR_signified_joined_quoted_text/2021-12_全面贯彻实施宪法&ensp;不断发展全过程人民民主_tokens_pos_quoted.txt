@@ -1,0 +1,9 @@
+四_NUM 个_NUM 机关_NOUN
+中国_PROPN 之_PART 治_NOUN
+十一_NUM 个_NUM 坚持_NOUN
+两_NUM 个_NUM 确立_NOUN
+习近_NOUN 平法_NOUN 治_NOUN 思想_NOUN 概论_NOUN
+国培_NOUN 计划_NOUN
+学_VERB 宪法_NOUN 讲_VERB 宪法_NOUN
+宪法_NOUN 卫士_NOUN
+两_NUM 微_ADJ 一端_NOUN

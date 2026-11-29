@@ -1,0 +1,3 @@
+一_NUM 府_NOUN 一委_NOUN 两院_NOUN
+发展_VERB 符合_VERB 国情_NOUN 的_PART 民主_NOUN 制度_NOUN ，_PUNCT 为_ADP 国家_NOUN 现代化_NOUN 提供_VERB 有力_ADJ 保障_NOUN
+朝阳_NOUN 窗口_NOUN

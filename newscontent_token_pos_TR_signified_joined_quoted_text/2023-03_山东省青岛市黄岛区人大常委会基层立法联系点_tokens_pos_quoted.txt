@@ -1,0 +1,18 @@
+5_NUM +_PUNCT 5_NUM +_PUNCT 7_NUM
+国_NOUN 之_PART 重任_NOUN
+海上_NOUN 石油_NOUN 工厂_NOUN
+智能_NOUN 深海_NOUN 牧场_NOUN
+中国_PROPN 十大_ADV 最_ADV 具_VERB 投资_NOUN 价值_NOUN 园区_NOUN
+双_NUM 招_NOUN 双引_NOUN
+四_NUM 张_NUM 国际_NOUN 名片_NOUN
+新时代_NOUN 幸福_ADJ 美好_ADJ 生活态_NOUN
+健康_NOUN 服务_NOUN 共同体_NOUN
+西海岸_PROPN 模式_NOUN
+需求_NOUN 驱动_NOUN
+红色_ADJ 物业_NOUN
+骑先_NOUN 锋_NOUN
+诉速_NOUN 办_NOUN
+1_NUM +_PUNCT 10_NUM
+平战_NOUN 结合_NOUN
+法治_NOUN 宣传_NOUN 教育_NOUN 示范_NOUN 基地_NOUN
+法治_NOUN 文化_NOUN 建设_NOUN 示范_NOUN 基地_NOUN

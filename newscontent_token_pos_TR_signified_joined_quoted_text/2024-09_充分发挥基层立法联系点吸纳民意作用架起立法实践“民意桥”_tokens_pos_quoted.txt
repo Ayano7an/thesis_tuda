@@ -1,0 +1,12 @@
+家站_NOUN 室点_NOUN 共建_VERB 共享_VERB
+室_NOUN WPPD_SIGN 家_NOUN
+民意_NOUN 窗口_NOUN
+重要_ADJ 抓手_NOUN
+家_NOUN 站室_NOUN 点_NOUN 融合_VERB
+人大_NOUN 代表_NOUN 之_PART 家_NOUN
+人大_NOUN 代表_NOUN 联络站_NOUN
+人大_NOUN 代表_NOUN 工作室_NOUN
+专业_NOUN +_PUNCT 群众_NOUN
+原汁_NOUN 原味_NOUN
+一_NUM 府_NOUN 一委_NOUN 两院_NOUN
+线上_NOUN +_PUNCT 线下_NOUN

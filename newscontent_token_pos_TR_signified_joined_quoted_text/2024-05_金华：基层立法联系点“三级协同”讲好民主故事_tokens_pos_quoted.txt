@@ -1,0 +1,4 @@
+六_NUM 个_NUM 有_VERB
+法治_NOUN 长廊_NOUN 座谈会_NOUN
+立法_NOUN 联系点_NOUN +_PUNCT
+六化_ADJ 协同_NOUN

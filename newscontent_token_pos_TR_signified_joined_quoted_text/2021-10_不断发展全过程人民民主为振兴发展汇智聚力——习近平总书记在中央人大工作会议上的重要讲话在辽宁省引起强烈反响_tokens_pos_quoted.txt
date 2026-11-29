@@ -1,0 +1,4 @@
+三_NUM 农_NOUN
+代表_VERB 家站_NOUN
+双_NUM 联系_NOUN
+全国_ADJ 人大_NOUN 常委会_NOUN 委员长_NOUN 会议_NOUN 组成_NOUN 人员_NOUN 、_PUNCT 常委会_NOUN 委员_NOUN 直接_ADV 联系_ADJ 代表_NOUN 和_CCONJ 代表_NOUN 培训_NOUN 工作_NOUN 机制_NOUN ，_PUNCT 让_VERB 我_PRON 在_ADP 履职_NOUN 方面_NOUN 深深_ADV 受益_VERB 。_PUNCT

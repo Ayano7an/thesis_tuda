@@ -1,0 +1,6 @@
+中国_PROPN 叙事_NOUN
+件件_NUM 有_VERB 着落_NOUN ，_PUNCT 事事_NOUN 有_VERB 回音_NOUN
+西式_ADJ 民主_NOUN
+中国_PROPN 叙事_NOUN
+民主_NOUN 、_PUNCT 自由_NOUN
+中国_PROPN 叙事_NOUN

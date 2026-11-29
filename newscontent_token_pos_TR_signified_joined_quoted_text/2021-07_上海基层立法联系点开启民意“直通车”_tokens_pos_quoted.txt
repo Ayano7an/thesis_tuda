@@ -1,0 +1,4 @@
+我们_PRON 普通_ADJ 居民_NOUN ，_PUNCT 很_ADV 有_VERB 参与感_NOUN ，_PUNCT 也_ADV 感到_VERB 国家_NOUN 的_PART 法治_NOUN 体系_NOUN 是_VERB 在_ADV 不断_ADV 成熟_VERB 的_PART 、_PUNCT 与时俱进_VERB 的_PART 。_PUNCT
+神经_NOUN 末梢_NOUN
+立法_NOUN 直通车_NOUN
+基层_NOUN 立法_NOUN 联系点_NOUN 传播_VERB 法言法语_NOUN 、_PUNCT 法治_NOUN 思维_NOUN ，_PUNCT 使_VERB 其_PRON 融入_VERB 百姓_NOUN 生活_NOUN 。_PUNCT

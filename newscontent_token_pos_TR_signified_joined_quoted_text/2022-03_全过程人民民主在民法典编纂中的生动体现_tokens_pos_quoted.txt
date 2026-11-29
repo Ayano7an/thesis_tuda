@@ -1,0 +1,4 @@
+一_NUM 部_NUM 体现_VERB 对_ADP 生命_NOUN 健康_NOUN WPPD_SIGN
+民有_NOUN 所呼_NOUN 、_PUNCT 法有所_NOUN 应_VERB
+头顶_ADJ 安全_NOUN
+物业_NOUN 服务_NOUN 合同_NOUN

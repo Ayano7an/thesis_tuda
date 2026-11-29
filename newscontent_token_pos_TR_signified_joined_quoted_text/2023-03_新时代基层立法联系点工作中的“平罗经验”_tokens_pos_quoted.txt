@@ -1,0 +1,12 @@
+立法_NOUN 咨询_NOUN 委员会_NOUN 、_PUNCT 代表_NOUN 工作室_NOUN 、_PUNCT 立法_NOUN 信息_NOUN 采集点_NOUN 、_PUNCT 立法_NOUN 信息_NOUN 联络员_NOUN
+开门_VERB 立法_NOUN
+立法_NOUN 热议_NOUN
+我_PRON 当_VERB 代表_NOUN 为_VERB 人民_NOUN
+上接_ADJ ‘_PUNCT 天线_NOUN ’_PUNCT ，_PUNCT 下接_VERB ‘_PUNCT 地线_NOUN ’_PUNCT
+小院_NOUN 议事厅_NOUN
+小板_NOUN 凳议_NOUN 国事_NOUN
+圆桌_ADJ 会_NOUN
+以_ADP 人民_NOUN 为_VERB 中心_NOUN
+纳民智_NOUN 、_PUNCT 聚民力_NOUN 、_PUNCT 康民生_NOUN
+立法_NOUN 活水_NOUN
+解刨_VERB 麻雀_NOUN

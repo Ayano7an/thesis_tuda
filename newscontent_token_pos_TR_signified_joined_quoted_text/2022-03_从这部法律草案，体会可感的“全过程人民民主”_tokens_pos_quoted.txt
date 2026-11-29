@@ -1,0 +1,2 @@
+间接_ADJ 民主_NOUN
+直接_ADJ 民主_NOUN

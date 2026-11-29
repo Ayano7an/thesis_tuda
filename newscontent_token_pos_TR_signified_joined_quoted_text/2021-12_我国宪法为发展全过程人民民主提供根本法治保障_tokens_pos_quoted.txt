@@ -1,0 +1,2 @@
+人民_NOUN 民主_NOUN
+要_VERB 进一步_ADV 推进党_VERB 的_PART 领导_NOUN 入法_VERB WPPD_SIGN ，_PUNCT 推进党_VERB 的_PART 领导_NOUN 制度化_NOUN 、_PUNCT 法治化_NOUN 、_PUNCT 规范化_NOUN 。_PUNCT

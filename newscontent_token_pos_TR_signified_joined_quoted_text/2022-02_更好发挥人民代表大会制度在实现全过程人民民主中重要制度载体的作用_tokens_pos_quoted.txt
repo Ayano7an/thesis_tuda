@@ -1,0 +1,2 @@
+三_NUM 个_NUM 有效_ADJ 保证_NOUN
+四_NUM 个_NUM 机关_NOUN

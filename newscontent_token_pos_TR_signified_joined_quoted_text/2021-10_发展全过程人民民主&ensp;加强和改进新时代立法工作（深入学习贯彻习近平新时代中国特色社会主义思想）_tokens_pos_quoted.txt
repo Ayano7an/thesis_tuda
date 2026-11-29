@@ -1,0 +1,4 @@
+小_ADJ 切口_NOUN
+小快_ADJ 灵_NOUN
+依宪_ADV 立法_NOUN
+依法_ADV 立法_NOUN

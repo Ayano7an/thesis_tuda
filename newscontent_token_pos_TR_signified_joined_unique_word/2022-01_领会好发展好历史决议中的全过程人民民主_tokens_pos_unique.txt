@@ -1,0 +1,3 @@
+明确_NOUN
+QGRM_PROPN
+民主_NOUN

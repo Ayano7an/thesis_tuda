@@ -1,0 +1,6 @@
+码_NOUN
+扫码_VERB
+接单_VERB
+接单_VERB
+开_VERB
+国字号_NOUN

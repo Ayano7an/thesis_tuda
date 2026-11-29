@@ -1,0 +1,88 @@
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+关键_NOUN 小事_NOUN
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+急难_ADV 愁盼_VERB
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+原汁_NOUN 原味_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+关键_NOUN 小事_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+接诉_VERB 即办_VERB
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+四_NUM 不_NOUN 两_NUM 直_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+精准_ADJ 发力_NOUN
+建设_VERB 一个_NUM 什么样_PRON 的_PART 首都_NOUN ，_PUNCT 怎样_ADV 建设_VERB 首都_NOUN
+北京_PROPN 是_VERB 个_NUM 大_ADJ 基层_NOUN
+吹哨_VERB 报到_VERB
+接诉_VERB 即办_VERB
+围绕_VERB 中心_NOUN 、_PUNCT 服务_VERB 大局_NOUN
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+大_ADV 抓_VERB 基层_NOUN
+关键_NOUN 一_NUM 招_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+最_ADV 优解_NOUN
+民意_NOUN 最_ADV 大_ADJ 公约数_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+选题_NOUN 选点_NOUN
+补建_NOUN 难_VERB
+解剖_VERB 麻雀式_NOUN
+回‘家_NOUN ’_PUNCT 进‘站_VERB ’_PUNCT
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+市区_NOUN 联动_NOUN ，_PUNCT 协同_ADV 配合_VERB
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+小_ADJ 程序_NOUN +_PUNCT 融_VERB 媒体_NOUN
+明察_NOUN 暗访_NOUN +_PUNCT 吐槽会_NOUN
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+四_NUM 不_ADV 两_NUM 直_ADV
+小_ADJ 程序_NOUN +_PUNCT 融_VERB 媒体_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+一直_ADV 在_ADP 路上_NOUN
+下_DET 基层_NOUN
+后_DET 半_NUM 篇_NUM
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+前_DET 半_NUM 篇_NUM
+意见_NOUN 征集_NOUN —_PUNCT 意见_NOUN 梳理—_VERB 意见_NOUN 吸纳_VERB —_PUNCT 意见_NOUN 反馈_NOUN
+检查_NOUN 报告_NOUN +_PUNCT 问题_NOUN 清单_NOUN +_PUNCT 督促_NOUN 整改_NOUN
+万_NUM 名_NUM 代表_NOUN 查_VERB ‘_PUNCT 三边_NOUN ’_PUNCT
+身边_NOUN 、_PUNCT 路边_NOUN 、_PUNCT 周边_NOUN
+有_VERB 具体_ADJ 点位_NOUN 、_PUNCT 有_VERB 条款_NOUN 对照_NOUN 、_PUNCT 有_VERB 数据_NOUN 支撑_NOUN 、_PUNCT 有_VERB 整改_NOUN 建议_NOUN
+下_DET 基层_NOUN
+后_DET 半_NUM 篇_NUM
+万_NUM 名_NUM 代表_NOUN 下_VERB 基层_NOUN
+每月_ADV 一题_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+关键_ADJ 小事_NOUN
+身边_NOUN 、_PUNCT 路边_NOUN 、_PUNCT 周边_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN

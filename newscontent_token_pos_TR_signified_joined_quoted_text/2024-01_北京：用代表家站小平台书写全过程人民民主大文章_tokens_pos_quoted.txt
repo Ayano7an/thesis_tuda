@@ -1,0 +1,34 @@
+家_NOUN 站点_NOUN
+幸福_NOUN 驿站_NOUN
+善治_PROPN 代表_NOUN 联络站_NOUN
+连心_ADJ 代表_NOUN 联络站_NOUN
+惠农_PROPN 代表_NOUN 联络站_NOUN
+汇智_NOUN 代表_NOUN 联络站_NOUN
+沉_VERB 下去_VERB
+活_VERB 起来_VERB
+最后_ADJ 一_NUM 公里_NUM
+回家_VERB 站听_VERB 意见_VERB
+我_PRON 在_ADP 朝外_NOUN 立法_VERB 建言_VERB
+人大_NOUN 代表_NOUN ‘_PUNCT 在_ADP 身边_NOUN ’_PUNCT
+共益_ADJ 伙伴_NOUN 计划_NOUN
+一_NUM 池_NUM 春水_NOUN
+小院_NOUN 议事厅_NOUN
+居民_NOUN 恳谈会_NOUN
+南芦_NOUN 茶坊_NOUN
+三级_ADJ 人大_NOUN 代表_NOUN 联系_VERB 选民_NOUN
+站_NOUN 就_ADV 建_VERB 在_ADP 我们_PRON 家门口_NOUN ，_PUNCT 出_VERB 了_PART 家门_NOUN 就_ADV 能_VERB 进站_VERB ，_PUNCT 进_VERB 了_PART 站_NOUN 就_ADV 能_VERB 找到_VERB 代表_NOUN ，_PUNCT 不仅_ADV 急事儿_VERB 难事儿_ADV 有人_VERB 听_VERB ，_PUNCT 心_NOUN 也_ADV 凝聚_VERB 起来_VERB 了_PART 。_PUNCT
+沉下_VERB 去_VERB
+活_VERB 起来_VERB
+小_ADJ 平台_NOUN
+大_ADJ 作用_NOUN
+一下_ADV 雨_NOUN ，_PUNCT 路上_NOUN 就_ADV 全_ADV 是_VERB 积水_NOUN ，_PUNCT 走_VERB 不_ADV 了_VERB 人_NOUN 也_ADV 过_VERB 不_ADV 了_VERB 车_NOUN 。_PUNCT
+要_ADJ 紧事_NOUN
+15_NUM 分钟_NUM 社区_NOUN 生活圈_NOUN
+取消_VERB 退休_ADJ 职工_NOUN 门诊费_NOUN 报销_NOUN 额度_NOUN 2万_NUM 元_NUM 上限_NOUN
+千_NUM 名_NUM 代表_NOUN 问政_VERB 问需_NOUN
+入园_VERB 难_NOUN
+上_VERB 好园_NOUN
+买_VERB 菜难_NOUN
+真_ADV 方便_VERB
+好_ADJ 停车_NOUN
+双向_ADJ 奔赴_VERB

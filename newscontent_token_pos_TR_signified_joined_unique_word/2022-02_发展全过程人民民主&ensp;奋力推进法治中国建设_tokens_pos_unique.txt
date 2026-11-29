@@ -1,0 +1,4 @@
+QGRM_PROPN
+民主_NOUN
+人民_NOUN
+民主_NOUN

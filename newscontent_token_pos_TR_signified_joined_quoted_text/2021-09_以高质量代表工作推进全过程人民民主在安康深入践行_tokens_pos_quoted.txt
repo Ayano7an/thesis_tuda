@@ -1,0 +1,3 @@
+履职_NOUN 十佳_ADJ 典型_NOUN
+分级_VERB 定位_VERB 、_PUNCT 明确_VERB 功能_NOUN ，_PUNCT 紧扣_VERB 主题_NOUN 、_PUNCT 各_PRON 显_VERB 特色_NOUN
+双培_ADJ 双雁_NUM

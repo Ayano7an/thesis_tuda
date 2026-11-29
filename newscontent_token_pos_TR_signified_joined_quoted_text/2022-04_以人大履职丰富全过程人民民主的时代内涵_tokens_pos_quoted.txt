@@ -1,0 +1,6 @@
+急难_ADJ 愁盼_NOUN
+广西_PROPN 环保_NOUN 世纪_NOUN 行_NOUN
+一_NUM 选_VERB 了_PART 之_PART
+混合_ADJ 编组_NOUN 、_PUNCT 多级_ADJ 联动_NOUN 、_PUNCT 履职_NOUN 为_VERB 民_NOUN
+全天候_ADJ 联系_NOUN
+全_DET 过程_NOUN 参与_VERB

@@ -1,0 +1,12 @@
+QGM_PROPN
+外脑_NOUN
+典_NOUN
+琢玉_NOUN
+刀刃_NOUN
+分量_NOUN
+分量_NOUN
+力透纸背_NOUN
+成色_NOUN
+WPPD_SIGN
+全天候_ADJ
+十四五_NOUN

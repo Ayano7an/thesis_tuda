@@ -1,0 +1,7 @@
+QGRM_PROPN
+飞来峰_NOUN
+QGM_PROPN
+交锋_NOUN
+一国两制_NOUN
+黑灯瞎火_NOUN
+云帆_PROPN

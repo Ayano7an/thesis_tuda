@@ -1,0 +1,4 @@
+街谈巷议_NOUN
+感知_VERB
+可用_VERB
+双联_ADJ

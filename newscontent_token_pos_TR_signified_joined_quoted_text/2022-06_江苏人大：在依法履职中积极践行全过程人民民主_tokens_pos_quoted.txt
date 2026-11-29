@@ -1,0 +1,4 @@
+争当_VERB 表率_NOUN 、_PUNCT 争做_VERB 示范_NOUN 、_PUNCT 走_VERB 在_ADP 前列_NOUN
+强富_VERB 美_ADJ 高_VERB
+争当_VERB 表率_NOUN 、_PUNCT 争做_VERB 示范_NOUN 、_PUNCT 走_VERB 在_ADP 前列_NOUN
+强富_NOUN 美_ADJ 高_VERB

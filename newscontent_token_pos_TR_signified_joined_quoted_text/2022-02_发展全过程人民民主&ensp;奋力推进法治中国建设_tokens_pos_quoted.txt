@@ -1,0 +1,6 @@
+数字_NOUN 游戏_NOUN
+世所_NOUN 罕见_VERB 的_PART 经济_NOUN 快速_ADJ 发展_NOUN 奇迹_NOUN 和_CCONJ 社会_NOUN 长期_NOUN 稳定_NOUN 奇迹_NOUN
+一_NUM 府_NOUN 一委_NOUN 两院_NOUN
+全_DET 过程_NOUN
+人民_NOUN 民主_NOUN
+一切_DET 权力_NOUN

@@ -1,0 +1,1 @@
+广东省_PROPN 促进_VERB 海洋_NOUN 经济_NOUN 高_ADJ 质量_NOUN 发展_NOUN 条例_NOUN （_PUNCT 草案_NOUN ）_PUNCT

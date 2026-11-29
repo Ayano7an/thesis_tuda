@@ -1,0 +1,4 @@
+对_ADP 人民_NOUN 负责_VERB
+三_NUM 农_NOUN
+住宅_NOUN 建设_NOUN 用地_NOUN 使用权_NOUN 期限_NOUN 届满_VERB 自动_ADV 续期_VERB
+人大_NOUN 代表_NOUN 是_VERB 法定_ADJ 职务_NOUN ，_PUNCT 是_VERB 一_NUM 份_NUM 沉甸甸_VERB 的_PART 责任_NOUN 。_PUNCT

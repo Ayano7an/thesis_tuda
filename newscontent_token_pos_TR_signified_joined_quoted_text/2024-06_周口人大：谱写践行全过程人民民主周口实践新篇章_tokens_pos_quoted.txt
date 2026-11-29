@@ -1,0 +1,10 @@
+撤地_VERB 设市_VERB
+四_NUM 个_NUM 机关_NOUN
+第一_NUM 议题_NOUN
+十大_ADJ 战略_NOUN
+最后_ADJ 一_NUM 公里_NUM
+留_VERB 得_PART 住_VERB 、_PUNCT 用_VERB 得_PART 好_VERB 、_PUNCT 管_VERB 到位_VERB 、_PUNCT 不_ADV 污染_VERB
+小_ADJ 切口_NOUN
+五_NUM 个_NUM 报告_NOUN
+三_NUM 个_NUM 一批_NUM
+五_NUM 个_NUM 报告_NOUN

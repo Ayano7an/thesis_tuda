@@ -1,0 +1,12 @@
+两汉_PROPN 三国_NOUN
+世界_NOUN 人_NOUN 与_CCONJ 自然_NOUN 生物圈_NOUN 保护区_NOUN
+一带_NOUN 一路_NOUN
+学研_NOUN 在_ADP 汉中_PROPN
+医养_NOUN 在_ADP 汉中_PROPN
+旅居_NOUN 在_ADP 汉中_PROPN
+兴业_NOUN 在_ADP 汉中_PROPN
+一_NUM 办_NOUN 七委_NOUN
+让_VERB 文物_NOUN 活_VERB 起来_VERB
+张骞_PROPN 故里·丝路_NOUN 原点_NOUN
+一带_NOUN 一路_NOUN
+两_NUM 个_NUM 联系_NOUN

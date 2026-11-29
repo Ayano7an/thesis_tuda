@@ -1,0 +1,9 @@
+全_DET 过程_NOUN
+全_DET 过程_NOUN
+全_DET 过程_NOUN
+全_DET 过程_NOUN
+全_DET 过程_NOUN
+全_DET 过程_NOUN
+个人_NOUN 秀_NOUN
+豆选_NOUN 民主_NOUN
+鞋子_NOUN 合不合脚_VERB ，_PUNCT 自己_PRON 穿_VERB 了_PART 才_ADV 知道_VERB 。_PUNCT

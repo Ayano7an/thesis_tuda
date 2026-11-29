@@ -1,0 +1,1 @@
+我们_PRON 的_PART 这个_DET 社会主义_NOUN 的_PART 民主_NOUN 是_VERB 任何_DET 资产阶级_NOUN 国家_NOUN 所_PART 不_ADV 可能_VERB 有的_VERB 最_ADV 广大_VERB 的_PART 民主_NOUN 。_PUNCT

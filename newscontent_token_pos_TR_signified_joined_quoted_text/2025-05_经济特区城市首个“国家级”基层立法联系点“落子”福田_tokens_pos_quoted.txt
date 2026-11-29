@@ -1,0 +1,4 @@
+开门_VERB 立法_NOUN
+立法_NOUN 征询_NOUN 十_NUM 步_NUM 工作法_NOUN
+开门_VERB 立法_NOUN
+这次_DET 经历_NOUN 让_VERB 我_PRON 深刻_ADV 感受_VERB 到_VERB 基层_NOUN 立法_NOUN 联系点_NOUN 的确_ADV 是_VERB 大家_PRON 表达_VERB 立法_NOUN 诉求_NOUN 的_PART 有效_ADJ 渠道_NOUN ，_PUNCT 群众_NOUN 的_PART 意见_NOUN 建议_VERB 能够_VERB 直达_VERB 国家_NOUN 立法_NOUN 机关_NOUN ，_PUNCT 坚定_VERB 了_PART 我_PRON 今后_NOUN 参与_VERB 立法_NOUN 联系点_NOUN 工作_NOUN 的_PART 信心_NOUN 。_PUNCT

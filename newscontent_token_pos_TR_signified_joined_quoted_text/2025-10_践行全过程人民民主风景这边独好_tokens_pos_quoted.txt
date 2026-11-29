@@ -1,0 +1,6 @@
+立法_NOUN 为民_VERB
+双向_ADJ 选择_NOUN
+来自_VERB 基层_NOUN 、_PUNCT 便捷_ADJ 参与_VERB 、_PUNCT 原汁原味_VERB 、_PUNCT 直接_ADJ 通达_VERB
+对_ADP 青少年_NOUN 实行_VERB 优惠_NOUN
+对_ADP 青少年_NOUN 实行_VERB 免费_NOUN 或者_CCONJ 优惠_NOUN
+民智_NOUN 力量_NOUN

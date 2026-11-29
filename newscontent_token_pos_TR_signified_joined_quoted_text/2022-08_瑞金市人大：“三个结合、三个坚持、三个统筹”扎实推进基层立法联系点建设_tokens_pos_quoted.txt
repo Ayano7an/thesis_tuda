@@ -1,0 +1,14 @@
+民意_NOUN 直通车_NOUN
+三_NUM 个_NUM 结合_NOUN
+三_NUM 个_NUM 坚持_NOUN
+三_NUM 个_NUM 统筹_NOUN
+瑞检青_PROPN 骑兵_NOUN
+瑞检青_PROPN 骑兵_NOUN
+法律_NOUN 八进_NOUN
+议事_NOUN 客厅_NOUN
+四_NUM 个_NUM 结合_NOUN
+五队_NOUN 三渠道_NOUN
+有_VERB 声色_NOUN
+五_NUM 支_NUM 文化_NOUN 队伍_NOUN
+三_NUM 个_NUM 文化_NOUN 渠道_NOUN
+议事_NOUN 客厅_NOUN

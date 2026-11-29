@@ -1,0 +1,8 @@
+从_ADP 群众_NOUN 中_PART 来_VERB ，_PUNCT 到_ADP 群众_NOUN 中_PART 去_VERB
+立法_NOUN 放水_VERB
+超生_VERB 即_ADV 辞退_NOUN
+超生_VERB 即_ADV 开除_VERB
+从_ADP 群众_NOUN 中_PART 来_VERB ，_PUNCT 到_ADP 群众_NOUN 中_PART 去_VERB
+有件_ADJ 必备_NOUN
+有备_ADJ 必审_NOUN
+有_VERB 错必_NOUN 纠_NOUN

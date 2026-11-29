@@ -1,0 +1,2 @@
+关键_ADJ 少数_NOUN
+秦巴_PROPN 明珠_NOUN

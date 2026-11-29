@@ -1,0 +1,3 @@
+全_DET 过程_NOUN
+人身_NOUN 安全_NOUN 保护令_NOUN 的_PART 申请_NOUN 主体_NOUN 扩大_VERB 到_VERB 基层_NOUN 组织_NOUN
+履职_NOUN 必修课_NOUN

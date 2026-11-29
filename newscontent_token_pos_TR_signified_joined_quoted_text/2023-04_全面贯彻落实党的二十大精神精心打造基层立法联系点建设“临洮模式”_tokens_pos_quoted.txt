@@ -1,0 +1,11 @@
+一_NUM 项_NUM 机制_NOUN
+三高_ADJ 目标_NOUN
+四化_NOUN 五_NUM 强_NOUN 一_NUM 优_NOUN
+五_NUM 强_NOUN 一_NUM 优_NOUN
+三有_NUM 一_NUM 创_NOUN
+一体_ADV 两翼_VERB
+普遍_ADJ 征求_NOUN
+重点_ADJ 领域_NOUN 征求_NOUN
+临洮_ADJ 合力_NOUN
+临洮_ADJ 合力_NOUN
+一_NUM 优_NOUN

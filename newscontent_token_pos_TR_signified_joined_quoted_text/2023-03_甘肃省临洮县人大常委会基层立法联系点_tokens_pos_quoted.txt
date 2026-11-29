@@ -1,0 +1,15 @@
+彩陶_NOUN 之_PART 乡_NOUN
+文化_NOUN 名片_NOUN
+一带_NOUN 一路_NOUN
+省级_ADJ 卫生城_NOUN
+省级_NOUN 园林_NOUN 城市_NOUN
+一点_PROPN 一_NUM 河_NOUN 两岸_NOUN 三_NUM 区_NOUN 五板块_NOUN
+一_NUM 区_NOUN 三园_NOUN
+中国_PROPN 森林氧_NOUN 吧_INTJ
+临洮_ADJ 模式_NOUN
+一_NUM 项_NUM 机制_NOUN
+一_NUM 创_VERB 两_NUM 高_ADJ 四化_NOUN 工作法_NOUN
+临洮_NOUN 模式_NOUN
+两_NUM 高_NOUN
+原汁_NOUN 原味_NOUN
+四_NUM WPPD_SIGN 实际_ADJ 情况_NOUN 来看_PART ，_PUNCT 主要_ADV 体现_VERB 在_ADP 积极_ADV 践行_VERB 全_DET 过程_NOUN WPPD_SIGN 四_NUM 个_NUM 聚焦_VERB 一个_NUM 优化_NOUN

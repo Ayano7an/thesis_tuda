@@ -1,0 +1,3 @@
+发令枪_NOUN
+三公_NOUN
+QGM_PROPN

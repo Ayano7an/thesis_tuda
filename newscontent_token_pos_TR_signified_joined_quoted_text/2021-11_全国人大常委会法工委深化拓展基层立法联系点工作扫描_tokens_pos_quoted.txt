@@ -1,0 +1,4 @@
+人大_NOUN 代表_NOUN 之_PART 家_NOUN
+吃_VERB 讲_VERB 茶_NOUN
+原汁_NOUN 原味_NOUN
+神经_ADJ 网络_NOUN

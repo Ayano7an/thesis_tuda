@@ -1,0 +1,2 @@
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+必须_VERB 坚持_VERB

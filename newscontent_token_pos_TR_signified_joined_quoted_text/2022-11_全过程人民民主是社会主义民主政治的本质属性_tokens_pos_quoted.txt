@@ -1,0 +1,2 @@
+五_NUM 个_NUM 基本_ADJ WPPD_SIGN 个_NUM 能否_NOUN
+三_NUM 权_NOUN 鼎立_VERB

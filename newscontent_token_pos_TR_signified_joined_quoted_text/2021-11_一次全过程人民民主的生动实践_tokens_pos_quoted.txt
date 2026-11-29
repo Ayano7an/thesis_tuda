@@ -1,0 +1,8 @@
+和平_NOUN 夜话_NOUN
+四_NUM 包_NOUN 三定_ADV 三_NUM 集中_NOUN
+老_ADJ 主席_NOUN
+新_ADJ 主席_NOUN
+海河_NOUN 英才_NOUN
+一_NUM 老_NOUN 一_NUM 小_NOUN
+我_PRON 要_VERB 真正_ADV 把_X 自己_PRON 认可_VERB 的_PART 、_PUNCT 具备_VERB 履职_NOUN 能力_NOUN 、_PUNCT 具有_VERB 良好_ADJ 社会_NOUN 形象_NOUN 的_PART 优秀_ADJ 人员_NOUN 选_VERB 出来_VERB ，_PUNCT 为_ADP 村庄_NOUN 发展_NOUN 贡献_VERB 力量_NOUN 。_PUNCT
+十_NUM 严禁_NOUN

@@ -1,0 +1,13 @@
+四_NUM 梁_NOUN 八柱_NOUN
+稳_VERB 经济_NOUN 、_PUNCT 促_VERB 发展_NOUN ，_PUNCT 人大_NOUN 在_ADP 行动_NOUN
+小_ADJ 切口_NOUN
+法规_NOUN 三部曲_NOUN
+一点十_NUM 面_NUM
+两_NUM 条例_NOUN
+两_NUM 听_VERB 一_NUM 创_VERB
+请_VERB 人民_NOUN 发声_VERB
+后_DET 半_NUM 篇_NUM 文章_NOUN
+人大_NOUN 主任_NOUN ·_PUNCT 代表_PROPN 面对面_NOUN
+小_ADJ 草墩_NOUN 上_PART 坐_VERB 一_NUM 坐_VERB ，_PUNCT 闹心_VERB 烦心_NOUN 全_ADV 解决_VERB 。_PUNCT
+人大_NOUN 代表_NOUN 联络站_NOUN +_PUNCT
+连点_ADJ 成线_NOUN 、_PUNCT 以线_ADV 带面_VERB

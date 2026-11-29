@@ -1,0 +1,20 @@
+组织_VERB 代表_NOUN 、_PUNCT 联系_VERB 选民_NOUN 、_PUNCT 服务_VERB 群众_NOUN 、_PUNCT 助力_VERB 发展_NOUN
+三级_ADJ 平台_NOUN
+五_NUM 个_NUM 民主_NOUN
+三上四_NUM 有_VERB
+四_NUM 项_NUM 举措_NOUN
+高位_NOUN 推进_NOUN
+高频_ADJ 活动_NOUN
+高效_ADJ 联络_NOUN
+高标_NOUN 考核_NOUN
+工业_NOUN 强市_VERB 、_PUNCT 产业_NOUN 兴市_VERB
+三日_NOUN 四周_NOUN
+五大_ADJ 工程_NOUN
+五大_NOUN 工程_NOUN
+素质_NOUN 提升_NOUN
+联系_VERB 群众_NOUN
+我_PRON 和_CCONJ 代表_NOUN 聊聊天_VERB
+述职_NOUN 评议_NOUN
+主题_NOUN 行动_NOUN
+工业_NOUN 强市_NOUN 、_PUNCT 产业_NOUN 兴市_VERB
+代表_NOUN 进_VERB 网格_NOUN

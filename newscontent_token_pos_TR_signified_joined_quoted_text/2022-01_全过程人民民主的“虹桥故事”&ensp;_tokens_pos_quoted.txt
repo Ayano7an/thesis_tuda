@@ -1,0 +1,5 @@
+华政_PROPN 附中_NOUN
+生活_NOUN 与_CCONJ 法_NOUN
+无校_ADJ 服日_NOUN
+学生_NOUN 在校_ADV 使用_VERB 手机_NOUN 规定_NOUN
+获得_VERB 感_NOUN

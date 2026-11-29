@@ -1,0 +1,4 @@
+名非_VERB 天造_NOUN ，_PUNCT 必_VERB 从_VERB 其实_NOUN 。_PUNCT
+人民_NOUN 当家_VERB 作主_VERB
+让_VERB 人民_NOUN 监督_VERB 权力_NOUN
+带_VERB 节奏_NOUN

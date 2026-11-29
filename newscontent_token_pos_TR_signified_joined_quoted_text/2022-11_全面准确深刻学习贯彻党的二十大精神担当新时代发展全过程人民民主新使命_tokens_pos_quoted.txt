@@ -1,0 +1,3 @@
+全面_ADV 准确_VERB 深刻_ADV 学习_VERB 贯彻党_NOUN 的_PART 二十_NUM 大_ADJ 精神_NOUN 担当_VERB 新时代_ADV 发展_VERB QGRM_PROPN 新_ADJ 使命_NOUN
+两_NUM 个_NUM 结合_NOUN
+团结_VERB 奋斗_VERB

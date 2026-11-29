@@ -1,0 +1,3 @@
+全_DET 过程_NOUN
+非_ADJ 全_DET 过程_NOUN
+一次性_ADJ 消费_NOUN

@@ -1,0 +1,20 @@
+海淀_NOUN 表达_NOUN
+海淀_NOUN 刻度_NOUN
+海淀_NOUN 刻度_NOUN
+三_NUM 个_NUM 没_ADV 想到_VERB
+督办_VERB 一_NUM 年_NUM 、_PUNCT 跟踪_ADV 督办_VERB 两_NUM 年_NUM
+一个_NUM 议案_NOUN 办_VERB 三年_NOUN
+推动_VERB 美丽_ADJ 乡村_NOUN 建设_NOUN 融入_VERB 中关村_PROPN 科学城_NOUN 发展_NOUN
+不_ADV 满意_VERB
+关于_ADP 加强_VERB 对_ADP 老旧_ADJ 社区_NOUN 改造_NOUN 的_PART 监督_NOUN 管理_NOUN 工作_NOUN 等_PART 方面_NOUN 的_PART 建议_NOUN
+关于_ADP 积极_ADV 推进_VERB 垃圾_NOUN 分类_NOUN ，_PUNCT 加快_VERB 建设_VERB 绿色_ADJ 海淀_NOUN 的_PART 建议_NOUN
+不_ADV 满意_VERB
+钱_NOUN 袋子_NOUN
+代表_NOUN 联系_ADJ 选民月_NOUN
+代表_NOUN 联系_ADJ 选民月_NOUN
+人民_NOUN 至上_VERB 、_PUNCT 生命_NOUN 至上_VERB
+促防疫_NOUN 、_PUNCT 解难题_NOUN 、_PUNCT 稳_ADJ 增长_NOUN
+来自_VERB 人民_NOUN 、_PUNCT 植根_VERB 人民_NOUN
+万_NUM 名_NUM 代表_NOUN 下_PART 基层_NOUN
+我_PRON 为_ADP 群众_NOUN 办_VERB 实事_NOUN
+桶_NOUN 前_PART 值守_NOUN

@@ -1,0 +1,1 @@
+这是_PRON 我国_NOUN 人民_NOUN 代表_NOUN 大会_NOUN 制度_NOUN 的_PART 特点_NOUN 和_CCONJ 优势_NOUN ，_PUNCT 充分_ADV 体现_VERB 了_PART ‘_PUNCT 国家_NOUN 一切_DET 权力_NOUN 属于_VERB 人民_NOUN ’_PUNCT 这_DET 一_NUM 基本_ADJ 原则_NOUN 。_PUNCT

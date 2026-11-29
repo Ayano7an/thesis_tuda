@@ -1,0 +1,7 @@
+原汁_NOUN 原味_NOUN
+值得_VERB 借鉴_VERB
+人民_NOUN 当家_NOUN 作主_NOUN
+直通车_NOUN 班次_NOUN
+明确_VERB 一_NUM 位_NUM 领导_NOUN 同志_NOUN 负责_VERB 联系点_NOUN 工作_NOUN
+1_NUM +_PUNCT 1_NUM +_PUNCT 1_NUM
+人大_NOUN 代表_NOUN 之_PART 家_NOUN

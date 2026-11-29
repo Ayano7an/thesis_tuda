@@ -1,0 +1,4 @@
+大_ADJ 喇叭_NOUN
+天津市_PROPN 选民_NOUN 登记_NOUN 信息_NOUN 系统_NOUN
+横_ADV 到_VERB 边_NOUN 、_PUNCT 纵_NOUN 到底_VERB 、_PUNCT 全覆盖_VERB
+二证_PROPN 一_NUM 书_NOUN

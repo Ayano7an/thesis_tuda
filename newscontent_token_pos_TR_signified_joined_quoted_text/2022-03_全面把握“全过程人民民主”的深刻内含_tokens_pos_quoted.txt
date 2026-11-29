@@ -1,0 +1,4 @@
+人民_NOUN 民主_VERB
+多数_NUM 人_NOUN 统治_VERB
+糟_VERB 得_PART 很_ADV
+坏_VERB 得_PART 很_ADV

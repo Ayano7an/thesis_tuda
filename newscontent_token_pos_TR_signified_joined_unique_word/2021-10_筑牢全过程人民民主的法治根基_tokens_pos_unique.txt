@@ -1,0 +1,3 @@
+修法_NOUN
+QGM_PROPN
+良法_NOUN

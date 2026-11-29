@@ -1,0 +1,3 @@
+两_NUM 个_NUM 联系_NOUN
+两_NUM 个_NUM 联系_NOUN
+代表_NOUN 部门_NOUN 面对面_ADJ

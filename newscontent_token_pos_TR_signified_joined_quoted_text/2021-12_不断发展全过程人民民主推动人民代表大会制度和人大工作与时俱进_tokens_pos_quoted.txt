@@ -1,0 +1,6 @@
+两_NUM 个_NUM 一百_NUM 年_NUM
+两_NUM 个_NUM 维护_NOUN
+六_NUM 个_NUM 必须_VERB 坚持_VERB
+中国_PROPN 民主_NOUN
+四_NUM 个_NUM 机关_NOUN
+两_NUM 个_NUM 维护_NOUN

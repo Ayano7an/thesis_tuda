@@ -1,0 +1,7 @@
+英雄_PROPN 机长_NOUN
+拖车_NOUN 大王_NOUN
+壁画_NOUN 医生_NOUN
+雨_NOUN 中_PART 逆行_VERB
+中国_PROPN 机长_NOUN
+拖车_NOUN 大王_NOUN
+摸_VERB 得_PART 着_VERB

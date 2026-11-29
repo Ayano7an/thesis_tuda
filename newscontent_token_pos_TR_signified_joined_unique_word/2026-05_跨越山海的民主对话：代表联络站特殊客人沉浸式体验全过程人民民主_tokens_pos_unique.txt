@@ -1,0 +1,3 @@
+窗口_NOUN
+养老_NOUN
+享老_NOUN

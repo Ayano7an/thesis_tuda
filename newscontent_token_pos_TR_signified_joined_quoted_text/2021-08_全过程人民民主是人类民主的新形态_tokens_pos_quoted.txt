@@ -1,0 +1,5 @@
+以_ADP 人民_NOUN 为_VERB 中心_NOUN
+民主_NOUN 共和_NOUN
+民主_ADJ 共和_NOUN
+以_ADP 人民_NOUN 为_VERB 中心_NOUN
+全_DET 领域_NOUN

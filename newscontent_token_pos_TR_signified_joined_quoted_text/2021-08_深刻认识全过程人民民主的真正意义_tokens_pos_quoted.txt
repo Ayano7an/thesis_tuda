@@ -1,0 +1,3 @@
+天赋_ADJ 人权_NOUN
+人生_NOUN 而_ADV 平等_VERB
+社会_NOUN 共和国_NOUN

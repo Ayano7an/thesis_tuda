@@ -1,0 +1,14 @@
+无锡_PROPN 篇章_NOUN
+行动_NOUN 方案_NOUN
+满意_ADJ 答卷_NOUN
+行动_NOUN 方案_NOUN
+作战_NOUN 图_NOUN
+幸福_NOUN 指数_NOUN
+深入_ADV 开展_VERB QGRM_PROPN 实践_NOUN 基地_NOUN 建设_NOUN
+幸福_NOUN 指数_NOUN
+市域_NOUN 一体化_NOUN 发展_NOUN
+132_NUM ，_PUNCT 找_VERB 代表_NOUN ！_PUNCT
+民意_NOUN 直通车_NOUN
+深入_ADV 开展_VERB QGRM_PROPN 实践_NOUN 基地_NOUN 建设_NOUN
+慧聚_PROPN 惠开_PROPN
+线上_NOUN 议事会_NOUN

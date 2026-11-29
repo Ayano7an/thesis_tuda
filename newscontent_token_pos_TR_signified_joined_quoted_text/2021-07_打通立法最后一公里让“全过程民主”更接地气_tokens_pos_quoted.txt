@@ -1,0 +1,12 @@
+以_ADP 人民_NOUN 为_VERB 中心_NOUN
+六_NUM 个_NUM 结合_NOUN
+书面_ADJ 征求_NOUN 、_PUNCT 基层_NOUN 调研_NOUN 、_PUNCT 面对面_ADJ 座谈_NOUN
+选民_NOUN 接待日_NOUN
+4_NUM ＋_PUNCT 1_NUM
+人大_NOUN 代表_NOUN 之_PART 家_NOUN （_PUNCT 工作室_NOUN ）_PUNCT
+双_NUM 职务_NOUN
+高质_ADV 高效_VERB
+双_NUM 职务_NOUN
+以_ADP 人民_NOUN 为_VERB 中心_NOUN
+走_VERB 出去_VERB 与_CCONJ 请_VERB 进来_VERB
+意见_NOUN 征集_NOUN 与_CCONJ 法制_NOUN 宣传_NOUN

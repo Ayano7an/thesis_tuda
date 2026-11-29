@@ -1,0 +1,3 @@
+桂湘_PROPN 黔_PROPN 区域_NOUN /_PUNCT 流域_NOUN 民族_NOUN 文化_NOUN 保护_NOUN 传承_NOUN 和_CCONJ 发展_VERB 协同_ADJ 立法_NOUN
+前沿_ADJ 阵地_NOUN
+一大_NUM 步_NOUN

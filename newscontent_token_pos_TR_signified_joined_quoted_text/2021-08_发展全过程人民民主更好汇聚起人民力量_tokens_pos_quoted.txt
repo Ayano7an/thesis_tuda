@@ -1,0 +1,1 @@
+物之不齐_VERB ，_PUNCT 物_NOUN 之_PART 情_NOUN 也_PART 。_PUNCT

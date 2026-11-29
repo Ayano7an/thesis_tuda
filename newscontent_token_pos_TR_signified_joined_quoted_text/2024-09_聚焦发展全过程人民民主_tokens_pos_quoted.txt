@@ -1,0 +1,8 @@
+七_NUM 个_NUM 聚焦_NOUN
+聚焦_VERB 发展_VERB QGRM_PROPN
+七_NUM 个_NUM 聚焦_NOUN
+民主_NOUN 赤字_NOUN
+民主_NOUN 失色_NOUN
+民主_NOUN 过剩_NOUN
+民主_NOUN 超速_NOUN
+街头_NOUN 政治_NOUN

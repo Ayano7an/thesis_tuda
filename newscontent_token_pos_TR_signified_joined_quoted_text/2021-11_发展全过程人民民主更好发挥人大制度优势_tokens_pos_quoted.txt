@@ -1,0 +1,7 @@
+八_NUM 个_NUM 能否_VERB
+中国_PROPN 之_PART 治_NOUN
+西方_NOUN 之乱_NOUN
+这_DET 方面_NOUN WPPD_SIGN
+其兴_NOUN 也_ADV 勃焉_VERB ，_PUNCT 其亡_PRON 也_ADV 忽焉_VERB
+六_NUM 个_NUM 必须_VERB 坚持_VERB
+四_NUM 个_NUM 机关_NOUN

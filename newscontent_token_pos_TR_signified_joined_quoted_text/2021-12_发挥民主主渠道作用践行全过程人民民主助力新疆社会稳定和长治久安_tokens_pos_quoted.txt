@@ -1,0 +1,4 @@
+民族_NOUN 团结_NOUN 一家亲_NOUN
+全链_ADJ 条式_NOUN
+一_NUM 府_NOUN 一委_NOUN 两院_NOUN
+人大_NOUN 代表_NOUN 大讲堂_NOUN
